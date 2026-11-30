@@ -180,6 +180,7 @@ class Developer {
 
 ---
 
+
 <div align="center">
 
 ## 📊 THE GITHUB CHRONICLES
@@ -188,13 +189,15 @@ class Developer {
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhijeet-db&show_icons=true&include_all_commits=true&hide_border=true&bg_color=1C1916&title_color=C6A15B&text_color=E8DCC4&icon_color=C6A15B" />
-
-<img width="49%" src="https://streak-stats.demolab.com?user=abhijeet-db&hide_border=true&background=1C1916&ring=C6A15B&fire=C6A15B&currStreakLabel=C6A15B&sideLabels=E8DCC4&currStreakNum=E8DCC4&sideNums=E8DCC4&dates=B7A88D" />
+<a href="https://github.com/abhijeet-db">
+<img width="65%" src="https://github-readme-stats.vercel.app/api?username=abhijeet-db&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&bg_color=1C1916&title_color=C6A15B&text_color=E8DCC4&icon_color=C6A15B" />
+</a>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhijeet-db&bg_color=1C1916&color=E8DCC4&line=C6A15B&point=F1DDAA&area=true&hide_border=true" />
+<a href="https://github.com/abhijeet-db">
+<img width="65%" src="https://streak-stats.demolab.com/?user=abhijeet-db&theme=dark&hide_border=true&background=1C1916&ring=C6A15B&fire=C6A15B&currStreakLabel=C6A15B&sideLabels=E8DCC4&currStreakNum=E8DCC4&sideNums=E8DCC4&dates=B7A88D" />
+</a>
 
 </div>
 
