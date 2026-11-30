@@ -130,35 +130,58 @@ class Developer {
 
 </div>
 
-### 01 · Ahlami — Dream Interpretation Platform
+### 01. Ahlami Dream Interpretation
+**Flutter · Firebase · REST APIs · ZEGOCLOUD · Gemini API · Stripe**
 
-**Flutter · GetX · Firebase · Stripe · ZEGOCLOUD · Azure**
+A cross-platform Flutter application that enables users to receive expert dream interpretations through real-time chat and one-on-one voice calls.
 
-- Developed separate user and expert applications.
-- Integrated real-time chat and audio/video calling.
-- Implemented Stripe payment integration.
-- Built notification-driven request and communication workflows.
-- Contributed to Android and iOS releases.
+- Integrated Firebase Authentication, REST APIs, and ZEGOCLOUD for audio calling.
+- Implemented Gemini API-powered AI features and Stripe payment integration.
+- Added multilingual support, push notifications, Apple Sign-In, and Google Sign-In.
 
-### 02 · SerSi AI — Business Management Platform
+[Play Store](https://play.google.com/store/apps/details?id=com.ahlami.ahlamidreams) · [App Store]([YOUR_APP_STORE_LINK](https://apps.apple.com/in/app/ahlami-%D8%A7%D8%AD%D9%84%D8%A7%D9%85%D9%8A-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D9%84%D8%A7%D9%85/id6754602378))
 
-**Flutter · BLoC · REST APIs · Firebase · AI Integration**
+---
 
-- Developed Business Owner and Team applications.
-- Implemented employee management and team communication.
-- Integrated tasks, to-dos, and group conversations.
-- Worked on AI-powered business assistance.
-- Contributed to production-ready mobile experiences.
+### 02. LifeVibe
+**Flutter · AI · REST APIs · BLoC · Stripe · Firebase**
 
-### 03 · TreeBlazz — Marketplace & Delivery Ecosystem
+An AI-powered health and wellness application designed to help users improve their lifestyle through nutrition tracking, personalized health insights, and interactive radar chart visualizations.
 
-**Flutter · REST APIs · Firebase · AeroPay · Geolocation**
+- AI-assisted recommendations and personalized health insights.
+- Meal and activity logging, goal tracking, and subscription management.
+- Rewards system and secure authentication with Google and Apple Sign-In.
 
-- Contributed to customer, business, driver, and delivery applications.
-- Integrated payment and geolocation functionality.
-- Worked on delivery workflows and distance-based shipping calculations.
-- Contributed to production deployment and App Store releases.
+[Play Store](https://play.google.com/store/apps/details?id=com.vibeja.app&pcampaignid=web_share) · [App Store](https://apps.apple.com/in/app/lifevibe/id6756407133)
 
+---
+
+### 03. Intercessory Army
+**Flutter · Firebase · REST APIs · Real-time Communication**
+
+A faith-based community platform that allows users to submit and track prayer requests while staying connected with their church community.
+
+- Prayer request submission and tracking.
+- Church events, daily Bible verses, sermons, and multimedia content.
+- Secure authentication, real-time conference calling, and push notifications.
+- Personalized user profiles.
+
+[Play Store](https://play.google.com/store/apps/details?id=com.intercessory.army&pcampaignid=web_share) · [App Store](https://apps.apple.com/in/app/intercessory-army/id6760646458)
+
+---
+
+### 04. SerSi AI
+**Flutter · AI · REST APIs · Firebase · Google Calendar API**
+
+An AI-powered business management and team collaboration platform that helps businesses streamline daily operations through intelligent automation and centralized management.
+
+- SerSi Harmony AI business assistant.
+- Employee and team management.
+- Real-time chat and group messaging.
+- Task management and personal to-do lists.
+- Google Calendar synchronization.
+
+[Play Store](YOUR_PLAY_STORE_LINK) · [App Store](YOUR_APP_STORE_LINK)
 <div align="center">
 <img src="https://img.shields.io/badge/CRAFTED%20WITH-Flutter%20%26%20Dart-C6A15B?style=for-the-badge&labelColor=1C1916" />
 </div>
