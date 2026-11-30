@@ -190,12 +190,6 @@ class Developer {
 <br/>
 
 <a href="https://github.com/abhijeet-db">
-<img width="65%" src="https://github-readme-stats.vercel.app/api?username=abhijeet-db&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=1C1916&title_color=C6A15B&text_color=E8DCC4&icon_color=C6A15B" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/abhijeet-db">
 <img width="65%" src="https://streak-stats.demolab.com/?user=abhijeet-db&theme=dark&hide_border=true&background=1C1916&ring=C6A15B&fire=C6A15B&currStreakLabel=C6A15B&sideLabels=E8DCC4&currStreakNum=E8DCC4&sideNums=E8DCC4&dates=B7A88D" />
 </a>
 
