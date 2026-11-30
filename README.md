@@ -139,7 +139,7 @@ A cross-platform Flutter application that enables users to receive expert dream 
 - Implemented Gemini API-powered AI features and Stripe payment integration.
 - Added multilingual support, push notifications, Apple Sign-In, and Google Sign-In.
 
-[Play Store](https://play.google.com/store/apps/details?id=com.ahlami.ahlamidreams) · [App Store]([YOUR_APP_STORE_LINK](https://apps.apple.com/in/app/ahlami-%D8%A7%D8%AD%D9%84%D8%A7%D9%85%D9%8A-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D9%84%D8%A7%D9%85/id6754602378))
+[Play Store](https://play.google.com/store/apps/details?id=com.ahlami.ahlamidreams) · [App Store](https://apps.apple.com/in/app/ahlami-%D8%A7%D8%AD%D9%84%D8%A7%D9%85%D9%8A-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D9%84%D8%A7%D9%85/id6754602378)
 
 ---
 
@@ -181,7 +181,7 @@ An AI-powered business management and team collaboration platform that helps bus
 - Task management and personal to-do lists.
 - Google Calendar synchronization.
 
-[Play Store](YOUR_PLAY_STORE_LINK) · [App Store](YOUR_APP_STORE_LINK)
+[Play Store](https://play.google.com/store/apps/details?id=com.sersiai.businessowner&pcampaignid=web_share) · [App Store](https://apps.apple.com/in/app/sersi-ai-business-owner/id6802538243)
 <div align="center">
 <img src="https://img.shields.io/badge/CRAFTED%20WITH-Flutter%20%26%20Dart-C6A15B?style=for-the-badge&labelColor=1C1916" />
 </div>
