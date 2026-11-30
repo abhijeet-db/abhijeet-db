@@ -10,9 +10,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/abhijeet-db">
-<img src="https://img.shields.io/badge/GitHub-Explore%20Profile-30271F?style=for-the-badge&logo=github&logoColor=E8DCC4" />
-</a>
+
 <a href="https://linkedin.com/in/abhijeet-yaduwanshi-11b228256">
 <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-C6A15B?style=for-the-badge&logo=linkedin&logoColor=1C1916" />
 </a>
